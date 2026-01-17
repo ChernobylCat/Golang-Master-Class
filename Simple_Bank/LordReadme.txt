@@ -1,0 +1,1 @@
+* (Star) Like func NewServer(store *db.Store) *Server That's Mean STRUCT POINTER
